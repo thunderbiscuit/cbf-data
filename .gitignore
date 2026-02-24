@@ -1,0 +1,3 @@
+# Python uv virtual environment
+.venv
+filters.db
